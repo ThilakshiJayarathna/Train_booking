@@ -1,0 +1,75 @@
+# =========================
+# Java
+# =========================
+*.class
+*.log
+
+# =========================
+# Maven
+# =========================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+
+# =========================
+# NetBeans
+# =========================
+nbproject/private/
+build/
+dist/
+nbbuild/
+.nb-gradle/
+
+# =========================
+# Eclipse (optional)
+# =========================
+.settings/
+.project
+.classpath
+
+# =========================
+# IntelliJ IDEA (optional)
+# =========================
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# =========================
+# Tomcat
+# =========================
+tomcat/
+logs/
+temp/
+work/
+webapps/
+
+# =========================
+# Environment / Config
+# =========================
+*.env
+config.properties
+application.properties
+
+# =========================
+# Database
+# =========================
+*.sql
+*.db
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Misc
+# =========================
+*.swp
+*.bak
